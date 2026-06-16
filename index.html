@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my profile</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #1f291d;
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background-color: #4c4f49;
+            border-radius: 16px;
+            padding: 40px 30px;
+            width: 320px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 16px;
+        }
+
+        .name {
+            color: #ffffff;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .location {
+            color: #a3e635;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 14px;
+        }
+
+        .bio {
+            color: #aaaaaa;
+            font-size: 14px;
+            margin-bottom: 24px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .links a {
+            display: block;
+            background-color: #2a2a2a;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background-color 0.2s;
+        }
+
+        .links a:hover {
+            background-color: #3a3a3a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img class="avatar" src="https://avatars.githubusercontent.com/u/291899548?v=4" alt="profile photo">
+        <h1 class="name">Sahar Ghasemzadeh Tehrani</h1>
+        <p class="location">Tehran, Iran</p>
+        <p class="bio">"Front-end developer and avid reader."</p>
+
+        <div class="links">
+            <a href="https://github.com/saharghasemzadeh-0685">GitHub</a>
+            <a href="mailto:sahar.ghasemzadeh.t@gmail.com">email</a>
+            <a href="https://instagram.com/sght06">Instagram</a>
+        </div>
+    </div>
+
+</body>
+</html>
